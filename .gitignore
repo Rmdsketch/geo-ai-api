@@ -1,0 +1,14 @@
+# Virtual Environment
+venv/
+env/
+__pycache__/
+
+# Output & Temporary files
+output/*
+!output/.gitkeep
+temp/
+*._temp/
+/tmp/
+
+# Model berat (Opsional: hapus baris ini jika model ingin di-upload)
+# model_dir/
